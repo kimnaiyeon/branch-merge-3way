@@ -2,6 +2,10 @@ first
 
 commit1
 
+<<<<<<< HEAD
 commit2
 
 commit3
+=======
+commit2 commit2-1 commit2-2
+>>>>>>> new-branch
